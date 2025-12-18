@@ -1,0 +1,3 @@
+user_id,name,role,department,section,temperature,temperature_status,symptoms,has_symptoms,report_date
+S001,John Doe,Student,Computer Science,CS-101,36.5,normal,None,Yes,2025-12-17
+T001,Jane Smith,Teacher,Mathematics,MATH-201,37.8,high,"Fever, cough",Yes,2025-12-17

@@ -1,0 +1,6 @@
+user_id,name,role,department,section,temperature,temperature_status,symptoms,has_symptoms,report_date
+3456778,balancio princess,Student,CICS,2108,45,high,NONE,Yes,2025-12-17
+23467,GARING YNAH,Student,CICS,2108,45,high,NONE,Yes,2025-12-17
+56237,MARIEL,Teacher,CICS,,45,high,NONE,Yes,2025-12-17
+23455,DARYL RIQUIO,Teacher,CICS,,45,high,NONE,Yes,2025-12-17
+1234567,Rodil Rosemarie,Student,CICS,2108,45,high,none,Yes,2025-12-17

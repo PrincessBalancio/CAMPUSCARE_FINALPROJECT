@@ -1,0 +1,15 @@
+user_id,name,role,department,section,temperature,temperature_status,symptoms,has_symptoms,report_date
+24-76589,James Andal,Teacher,COE,,37,normal,Headache,Yes,2025-12-18
+21-67347,Mark Arellano,Student,COE,1103,37,normal,NONE,Yes,2025-12-18
+23-98538,Kieth Reyes,Student,COE,3108,37,normal,NONE,Yes,2025-12-17
+24-98635,Rose Torres,Student,CICS,2107,35,low,sick,Yes,2025-12-17
+21-98646,Will Byers,Student,CICS,3109,45,high,High fever and Cough,Yes,2025-12-17
+22-86578,Dustine Henderson,Teacher,COE,,36,normal,Headache,Yes,2025-12-17
+21-98764,Steve Harrington,Teacher,COE,,36,normal,NONE,Yes,2025-12-17
+21-27528,Rose Rodil,Teacher,COE,,38,high,Cough and headache,Yes,2025-12-17
+21-87648,Ynah Pangilinan,Teacher,CICS,,39,high,NONE,Yes,2025-12-17
+24-30682,Princess Balancio,Student,CICS,2108,35,low,NONE,Yes,2025-12-17
+24-36044,Patrice Garing,Student,CICS,2108,50,high,High fever,Yes,2025-12-17
+20-12567,Jose Santos,Teacher,CICS,,39,high,NONE,Yes,2025-12-17
+20-98765,Maria Reyes,Student,CICS,2101,36,normal,NONE,Yes,2025-12-17
+20-13456,John Cruz,Student,CICS,1207,39,high,Cough,Yes,2025-12-17
